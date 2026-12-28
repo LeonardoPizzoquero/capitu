@@ -136,7 +136,7 @@ impl Photo {
     pub fn from_rgb(width: usize, height: usize, rgb: &[u8]) -> Self {
         let plane = |c: usize| {
             Plane::rows(width, height, |y, out| {
-                for (out, p) in out.iter_mut().zip(rgb[y * width * 3..].chunks_exact(3)) {
+                for (out, p) in out.iter_mut().zip(rgb[y * width * 3..].as_chunks::<3>().0) {
                     *out = f32::from(p[c]);
                 }
             })
