@@ -25,12 +25,12 @@ file, byte for byte, or an error: each page and the whole file have a checksum.
 
 | Test | Result |
 |---|---|
-| A novel of 389,465 bytes on a 1920 × 1080 screen, four hand-held photos (Galaxy S24+, curved monitor) | recovered from each of the 4 photos |
+| A novel of 389,465 bytes on a 1920 × 1080 screen, five hand-held photos (Galaxy S24+, curved monitor) | recovered from each of the 5 photos, 2.5% to 6.4% of the cells read wrong |
 | The same novel on one A4 page, cells of 0.17 mm and of 0.13 mm | **simulated print and photo only** |
 | A page printed on real paper | not tested yet |
 
-The photos of the screen were taken with an earlier layout of the page, before the format was final. The cells are read by the same
-method. The program was changed once after the first look at those photos, to follow the curve of the monitor.
+Each photo was read alone, with no change to the program after the photos were taken. An earlier layout of the page was also recovered
+from each of four photos; the program was changed once after the first look at those, to follow the curve of the monitor.
 
 ## Use
 

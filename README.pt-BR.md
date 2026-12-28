@@ -25,12 +25,12 @@ arquivo, byte por byte, ou um erro: cada página e o arquivo inteiro têm um có
 
 | Teste | Resultado |
 |---|---|
-| Romance de 389.465 bytes em uma tela de 1920 × 1080, quatro fotos na mão (Galaxy S24+, monitor curvo) | recuperado de cada uma das 4 fotos |
+| Romance de 389.465 bytes em uma tela de 1920 × 1080, cinco fotos na mão (Galaxy S24+, monitor curvo) | recuperado de cada uma das 5 fotos, com 2,5% a 6,4% das células lidas errado |
 | O mesmo romance em uma página A4, células de 0,17 mm e de 0,13 mm | **só impressão e foto simuladas** |
 | Página impressa em papel de verdade | ainda não testado |
 
-As fotos da tela usaram um desenho anterior da página, antes de o formato ficar pronto. As células são lidas pelo mesmo método. O
-programa mudou uma vez depois da primeira olhada nessas fotos, para acompanhar a curva do monitor.
+Cada foto foi lida sozinha, sem mudar o programa depois de tiradas as fotos. Um desenho anterior da página também foi recuperado de
+cada uma de quatro fotos; o programa mudou uma vez depois da primeira olhada nelas, para acompanhar a curva do monitor.
 
 ## Uso
 
