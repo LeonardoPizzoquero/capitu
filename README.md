@@ -34,8 +34,13 @@ from each of four photos; the program was changed once after the first look at t
 
 ## Use
 
+Download the program for Windows, Linux or macOS from the [releases](https://github.com/LeonardoPizzoquero/capitu/releases), or build it with Rust 1.88 or newer:
+
 ```sh
-cargo install --path .
+cargo install --git https://github.com/LeonardoPizzoquero/capitu
+```
+
+```sh
 capitu write FILE                      # FILE.pdf, A4, cells of 4 dots at 600 dpi
 capitu write FILE --dots 5             # larger cells: easier to read, holds less
 capitu write FILE --screen 1920x1080   # FILE.png for a screen
