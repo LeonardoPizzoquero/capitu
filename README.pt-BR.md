@@ -34,8 +34,13 @@ cada uma de quatro fotos; o programa mudou uma vez depois da primeira olhada nel
 
 ## Uso
 
+Baixe o programa para Windows, Linux ou macOS nas [versões](https://github.com/LeonardoPizzoquero/capitu/releases) ou compile com o Rust 1.88 ou mais novo:
+
 ```sh
-cargo install --path .
+cargo install --git https://github.com/LeonardoPizzoquero/capitu
+```
+
+```sh
 capitu write ARQUIVO                      # ARQUIVO.pdf, A4, células de 4 pontos a 600 dpi
 capitu write ARQUIVO --dots 5             # células maiores: mais fácil de ler, cabe menos
 capitu write ARQUIVO --screen 1920x1080   # ARQUIVO.png para uma tela
