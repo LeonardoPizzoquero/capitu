@@ -1,0 +1,31 @@
+[package]
+name = "capitu"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Puts a whole file on a printed page or a screen and reads it back from a phone photo"
+authors = ["Leonardo Pizzoquero"]
+license = "MIT"
+repository = "https://github.com/LeonardoPizzoquero/capitu"
+keywords = ["paper", "backup", "barcode", "photo", "archive"]
+categories = ["encoding", "command-line-utilities", "multimedia::images"]
+include = ["src/**", "tests/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[dependencies]
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
+miniz_oxide = "0.9"
+png = "0.18"
+ppmd-rust = "1.6"
+rayon = "1.12"
+sha2 = "0.11"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+
+[profile.dev]
+opt-level = 2

@@ -1,0 +1,16 @@
+# capitu
+
+> Puts a whole file on a printed page (PDF) or a screen (PNG), and reads it back from phone photos. Rust library and command.
+
+- `capitu write FILE [-o OUT.pdf|OUT.png] [--paper a4|letter|WxH] [--dpi 600] [--dots 4] [--screen WxH] [--protection 40] [--force]`
+- `capitu read PHOTO... [-o OUTPUT] [--force]`: JPEG or PNG, any order, several photos of a page help each other
+- Exit codes: 0 success, 1 failure with the reason on stderr, 2 wrong arguments
+- The result is the same file, byte for byte, or an error
+- Photos need all four corner marks and must be originals: messaging apps shrink them
+- Tested with real photos of a screen; printed pages were only simulated so far
+
+## Docs
+
+- [README](README.md)
+- [Skill](skills/capitu/SKILL.md)
+- [Working on the code](AGENTS.md)
