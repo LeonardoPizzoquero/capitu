@@ -1,6 +1,6 @@
 ---
 name: capitu
-description: Put a file on a printed page or a screen as black and white cells and read it back from phone photos. Use when someone wants a paper backup of a file, to move a file by photo, or has a photo of an capitu page to read.
+description: Put a file on a printed page or a screen as black and white cells and read it back from phone photos. Use when someone wants a paper backup of a file, to move a file by photo, or has a photo of a capitu page to read.
 ---
 
 # capitu
